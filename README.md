@@ -1,5 +1,9 @@
 # Sets, Logic, Computation
 
+**This textbook is now part of the main [Open Logic
+repository](https://github.com/OpenLogicProject/OpenLogic) in the
+`textbooks/` directory. The separate repository will be retired.**
+
 [![Book Cover](https://slc.openlogicproject.org/slc.png)](https://slc.openlogicproject.org/slc-screen.pdf)
 
 _Sets, Logic, Computation_ is an introductory textbook on metalogic.
